@@ -24,6 +24,10 @@ on:
         description: 'true なら既存のPNGも撮り直す'
         required: false
         default: 'false'
+      dry_run:
+        description: 'true なら commit せず、確認用の画像だけ残す'
+        required: false
+        default: 'false'
 
 # 連続pushで撮影が重ならないようにする（commitの衝突を防ぐ）
 concurrency:
@@ -184,6 +188,10 @@ jobs:
             mkdir -p /tmp/og-out && cp "og/$SLUG.png" /tmp/og-out/
           done
 
+      - name: dry_run であることを知らせる
+        if: steps.pick.outputs.found == 'true' && github.event.inputs.dry_run == 'true'
+        run: echo "::notice::dry_run のため commit しません。画像は og-images アーティファクトで確認してください"
+
       - name: 確認用にアップロードする
         if: steps.pick.outputs.found == 'true'
         uses: actions/upload-artifact@v4
@@ -193,7 +201,7 @@ jobs:
           retention-days: 14
 
       - name: commit して push する
-        if: steps.pick.outputs.found == 'true'
+        if: steps.pick.outputs.found == 'true' && github.event.inputs.dry_run != 'true'
         run: |
           set -euo pipefail
           # og/ 以外は絶対に触らない（他の作業を巻き込まないため）
