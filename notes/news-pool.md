@@ -30,6 +30,37 @@
 
 ---
 
+## 2026-12-13発見（日曜・重点＝海外・国際機関）
+
+**取材の制約**: www.oecd.org / www.ilo.org が今回セッションのネットワーク許可外で到達できず（名前解決エラー）。uil.unesco.org も未試行・既知の未到達。
+以下はすべて検索結果の要約に基づく。**すべて「原文未確認」。紙面に使う前に一次情報で確認すること（OECDはCDNのPDF直リンク＋UA付きcurlの経路を試す）。**
+
+- **[海外・国際機関]** OECD『Navigating Life with Low Literacy and Numeracy』（PIAAC第2サイクル主題別報告）
+  - 概要: 2023年成人スキル調査（PIAAC）に基づき、31の国・地域で成人のおよそ3人に1人が基礎的スキルが低い（リテラシーまたは数的思考力のどちらかがレベル1以下）とされ、過去10年で割合が上昇したと検索要約にある。低スキル層は就業・健康・生活満足度・他者への信頼で不利。移民が「読みに苦労する層」の38％（OECD平均）を占めるとも。文脈に即した十分な時間の学習提供が短い抽象的指導より有効との指摘。**日本の数値は未確認。公表日は不確か**（URLは2026/07、検索要約には2026年3月3日との記載もあり食い違う）。**原文未確認。** 日本は第2サイクルの参加国だが、日本の位置づけは一次情報で要確認。
+  - 出典: [OECD 出版ページ](https://www.oecd.org/en/publications/2026/07/navigating-life-with-low-literacy-and-numeracy_ce2f32b6.html) / [全文](https://www.oecd.org/en/publications/navigating-life-with-low-literacy-and-numeracy_c198a20f-en/full-report.html)（いずれも未開封）
+  - 想定面: 10面「世界の学びを読む」候補。※OECDの成人教育・研修参加率を趣味等を含む生涯学習全体の参加率として説明しないこと
+  - 期限: なし
+  - 状態: 未使用
+
+- **[海外・国際機関]** ユネスコ『成人学習・教育に関する世界報告書』第6版（GRALE 6）の刊行時期
+  - 概要: 2026年1月付のDVV International・ICAEの資料では刊行は**2027年**とされる一方、EPALEの記事は2026年刊行とあり食い違う。2026年7月13〜14日にハンブルクで準備ワークショップ。UIL公式の刊行日の発表は検索では確認できず。**原文未確認。** 継続監視向き。
+  - 出典: [ICAE 2026-01](https://icae.global/en/2026/01/capacity-building-workshop-for-grale-6-for-the-asia-and-the-pacific-region/) / [EPALE](https://epale.ec.europa.eu/en/content/sixth-unesco-global-report-adult-learning-and-education)
+  - 想定面: 10面（刊行時の速報候補）
+  - 期限: 不明
+  - 状態: 未使用
+
+- **[海外・国際機関]** 英国（イングランド）で生涯学習の国家戦略を求める論調（FE Week）
+  - 概要: 2026年7〜8月の論説が、多くの国に生涯学習戦略があるのにイングランドにはないと指摘。技能担当相は産業戦略に成人教育の条項があると述べたと検索要約。**政府の決定ではなく論評。原文未確認。** 優先度低。
+  - 出典: [FE Week](https://feweek.co.uk/its-time-for-a-national-adult-learning-strategy)
+  - 想定面: 10面（補助）
+  - 期限: なし
+  - 状態: 未使用
+
+- **[継続監視]** ILO旗艦報告書（2026年5月5日）は第2号で掲載済みのため再記録せず。UNESCO UIL本体: 到達の再試行はできず（検索結果上でUILブログが表示されるのみ）。UIL・OECD・ILO等の新規公表は12月13日時点の検索で確認できず（動きなし）。
+  - 博物館登録事務の改善策（令和8年中）・社会教育調査・答申: 今回は調べておらず、動きは確認できず
+
+---
+
 ## 2026-12-12発見（土曜・重点＝博物館・文化／シニアの学び）
 
 **取材の制約**: www.mext.go.jp / www.bunka.go.jp / museum.bunka.go.jp / www.pref.osaka.lg.jp / www.jcp.or.jp がセッションのネットワーク許可外で到達できず（名前解決エラー）。
